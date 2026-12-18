@@ -394,46 +394,6 @@
     "</div>";
   }
 
-  function renderSpendenWie(beispiel) {
-    const konto = E.spendenkonto || {};
-    const nummer = String(E.whatsapp || "").replace(/\D/g, "");
-    const waLink = nummer
-      ? "https://wa.me/" + nummer + "?text=" + encodeURIComponent(t("whatsappNachricht"))
-      : beispiel ? "https://wa.me/" : "";
-    const hatKonto = Boolean(konto.iban);
-    const hatPaypal = Boolean(konto.paypal);
-    let html = "";
-
-    if (hatKonto) {
-      html += '<dl class="konto">' +
-        kontoZeile("inhaber", konto.inhaber, false) +
-        kontoZeile("iban", konto.iban, true) +
-        kontoZeile("bic", konto.bic, true) +
-      "</dl>";
-    }
-    if (hatPaypal) {
-      html += '<a class="knopf knopf-blau knopf-block" href="' + esc(konto.paypal) + '" target="_blank" rel="noopener">' + ICON.herz + "<span>" + esc(t("paypal")) + "</span></a>";
-    }
-    if (!hatKonto && !hatPaypal) {
-      html += "<p>" + esc(waLink ? t("spendenBald") : t("spendenBaldOhneWhatsapp")) + "</p>";
-    } else if (waLink) {
-      html += '<p class="mit-abstand">' + esc(t("spendenFrage")) + "</p>";
-    }
-    if (waLink) {
-      html += '<a class="knopf knopf-whatsapp knopf-block" href="' + esc(waLink) + '" target="_blank" rel="noopener">' + ICON.whatsapp + "<span>" + esc(t("whatsappSchreiben")) + "</span></a>";
-    }
-    $("spenden-wie-inhalt").innerHTML = html;
-  }
-
-  function kontoZeile(schluessel, wert, kopierbar) {
-    if (!wert) return "";
-    // ohne Leerzeichen kopieren – manche Banking-Apps lehnen eine IBAN mit Leerzeichen ab
-    const knopf = kopierbar
-      ? ' <button type="button" class="knopf knopf-neutral knopf-klein" data-kopieren="' + esc(String(wert).replace(/\s+/g, "")) + '">' + esc(t("kopieren")) + "</button>"
-      : "";
-    return '<div class="konto-zeile"><dt>' + esc(t(schluessel)) + '</dt><dd><bdi class="konto-wert">' + esc(wert) + "</bdi>" + knopf + "</dd></div>";
-  }
-
   function teilAdresse() {
     let adresse = E.adresse || location.href.split("#")[0].split("?")[0];
     if (sprache !== STANDARD_SPRACHE) adresse += (adresse.includes("?") ? "&" : "?") + "lang=" + sprache;
@@ -461,7 +421,6 @@
     renderSpenden(d);
     renderEinnahmen(d);
     renderProjekte(d);
-    renderSpendenWie(d.beispiel);
     renderTeilen();
     nachDemAufbau();
   }
@@ -699,7 +658,7 @@
     ["kasse", "#kasse"], ["top-spender", "#kasse"],
     ["spenden", "#spenden"], ["einnahmen", "#spenden"],
     ["projekte", "#projekte"],
-    ["spenden-wie", "#teilen"], ["teilen", "#teilen"]
+    ["teilen", "#teilen"]
   ];
   function reiterMitfuehren() {
     const leiste = document.querySelector(".reiter");

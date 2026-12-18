@@ -54,8 +54,8 @@ window.QAIDY_TEXTE = {
     kopieren: "نسخ",
     kopiert: "تم النسخ ✓",
     paypal: "تبرّع عبر PayPal",
-    teilenTitel: "شارك الصفحة مع العائلة",
-    teilenText: "كلما عرف أفراد العائلة أكثر، استطعنا أن نفعل معاً خيراً أكبر.",
+    teilenTitel: "شارك الصفحة",
+    teilenText: "كلما عرف الناس أكثر، استطعنا أن نفعل معاً خيراً أكبر.",
     teilenWhatsapp: "مشاركة على واتساب",
     teilenFacebook: "مشاركة على فيسبوك",
     linkKopieren: "نسخ الرابط",
@@ -64,7 +64,7 @@ window.QAIDY_TEXTE = {
     schliessen: "إغلاق",
     zurueck: "السابق",
     weiter: "التالي",
-    fusszeile: "صُنع بمحبة من أجل العائلة."
+    fusszeile: "صُنع بمحبة من أجل قايدي."
   },
 
   de: {
@@ -115,8 +115,8 @@ window.QAIDY_TEXTE = {
     kopieren: "Kopieren",
     kopiert: "Kopiert ✓",
     paypal: "Mit PayPal spenden",
-    teilenTitel: "Seite mit der Familie teilen",
-    teilenText: "Je mehr aus der Familie davon wissen, desto mehr können wir gemeinsam bewegen.",
+    teilenTitel: "Seite teilen",
+    teilenText: "Je mehr Menschen davon wissen, desto mehr können wir gemeinsam bewegen.",
     teilenWhatsapp: "Auf WhatsApp teilen",
     teilenFacebook: "Auf Facebook teilen",
     linkKopieren: "Link kopieren",
@@ -125,7 +125,7 @@ window.QAIDY_TEXTE = {
     schliessen: "Schließen",
     zurueck: "Zurück",
     weiter: "Weiter",
-    fusszeile: "Mit Liebe für die Familie gemacht."
+    fusszeile: "Mit Liebe für Qaidy gemacht."
   },
 
   // Badini – bitte von jemandem aus der Familie gegenlesen lassen
@@ -177,8 +177,8 @@ window.QAIDY_TEXTE = {
     kopieren: "کۆپی بکە",
     kopiert: "هاتە کۆپیکرن ✓",
     paypal: "ب PayPal ببەخشە",
-    teilenTitel: "ڤێ پەڕێ دگەل مالباتێ پارڤە بکە",
-    teilenText: "هەتا پتر ژ مالباتێ پێ بزانن، پتر دێ شێین پێکڤە باشیێ بکەین.",
+    teilenTitel: "ڤێ پەڕێ پارڤە بکە",
+    teilenText: "هەتا پتر خەلک پێ بزانن، پتر دێ شێین پێکڤە باشیێ بکەین.",
     teilenWhatsapp: "ل واتسئاپێ پارڤە بکە",
     teilenFacebook: "ل فەیسبووکێ پارڤە بکە",
     linkKopieren: "لینکێ کۆپی بکە",
@@ -187,7 +187,7 @@ window.QAIDY_TEXTE = {
     schliessen: "گرتن",
     zurueck: "پێشتر",
     weiter: "پاشتر",
-    fusszeile: "ب حەژێکرن بۆ مالباتێ هاتیە چێکرن."
+    fusszeile: "ب حەژێکرن بۆ قایدی هاتیە چێکرن."
   },
 
   en: {
@@ -238,8 +238,8 @@ window.QAIDY_TEXTE = {
     kopieren: "Copy",
     kopiert: "Copied ✓",
     paypal: "Donate with PayPal",
-    teilenTitel: "Share this page with the family",
-    teilenText: "The more family members know about it, the more good we can do together.",
+    teilenTitel: "Share this page",
+    teilenText: "The more people know about it, the more good we can do together.",
     teilenWhatsapp: "Share on WhatsApp",
     teilenFacebook: "Share on Facebook",
     linkKopieren: "Copy link",
@@ -248,6 +248,6 @@ window.QAIDY_TEXTE = {
     schliessen: "Close",
     zurueck: "Previous",
     weiter: "Next",
-    fusszeile: "Made with love for the family."
+    fusszeile: "Made with love for Qaidy."
   }
 };
