@@ -169,8 +169,7 @@ window.QAIDY_DATEN = {
     { name: "شيرزاد إلياس چيچو", betrag: 150000, waehrung: "IQD", notiz: { ar: "اشتراك لمدة ستة أشهر", de: "Beitrag für 6 Monate", ku: "بەشداری بۆ شەش هەیڤان", en: "Contribution for 6 months" } },   // Nr. 9
     { name: "أبو خيري فلاح أستاذ قادر", betrag: 45000, waehrung: "IQD" },   // Nr. 10
     { name: "حسن علي", betrag: 60000, waehrung: "IQD", notiz: { ar: "بمناسبة خطوبة ابنه", de: "Zur Verlobung seines Sohnes", ku: "بۆ دەزگیرانیا کورێ وی", en: "For his son's engagement" } },   // Nr. 11
-    { name: "فطو يوم الأربعاء", betrag: 81000, waehrung: "IQD" },   // Nr. 12
-    { name: "فطو يوم الأربعاء", betrag: 7500, waehrung: "IQD" },   // Nr. 13
+    // Nr. 12 und 13 („فطو يوم الأربعاء“) stehen unten bei den weiteren Einnahmen
   ],
 
   // -------------------------------------------------------------------
@@ -187,6 +186,9 @@ window.QAIDY_DATEN = {
       betrag: 350000, waehrung: "IQD",
       notiz: { ar: "صرف ٢٥ ورقة من فئة ١٠٠ دولار", de: "25 Hundert-Dollar-Scheine gewechselt", ku: "گوهۆڕینا ٢٥ پەڕێن ١٠٠ دۆلاری", en: "Exchanged 25 hundred-dollar bills" }
     },
+    // aus der Dinar-Liste (Nr. 12 und 13) hierher verschoben
+    { titel: "فطو يوم الأربعاء", betrag: 81000, waehrung: "IQD" },
+    { titel: "فطو يوم الأربعاء", betrag: 7500, waehrung: "IQD" },
   ],
 
   // -------------------------------------------------------------------
