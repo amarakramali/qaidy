@@ -1,4 +1,8 @@
 # Wird NICHT veröffentlicht:
+# Interne Buchhaltung (Kassenbuch, Ausgaben, Fotos) – bleibt nur auf dem PC
+/Buchhaltung/
+# Original-Fotos/Videos der Projekte – die Seite nutzt die Kopien in bilder/projekte/
+/Projekte/
 # Original-Foto (die Seite nutzt die verkleinerte Kopie bilder/karajal.jpg)
 Karajal Temple.png
 # Anleitung und Hochlade-Knopf nur für dich auf dem PC

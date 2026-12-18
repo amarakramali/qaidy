@@ -29,7 +29,7 @@
   const SVG_ATTR = 'viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"';
   const ICON = {
     // Familienzeichen: Haus mit Herz – wie oben auf der Seite
-    logo: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M12 17.6s-3.4-2-3.4-4.3a1.8 1.8 0 0 1 3.4-.8 1.8 1.8 0 0 1 3.4.8c0 2.3-3.4 4.3-3.4 4.3z" fill="#F2C46D" stroke="none"/></svg>',
+    logo: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><path d="M12 17.6s-3.4-2-3.4-4.3a1.8 1.8 0 0 1 3.4-.8 1.8 1.8 0 0 1 3.4.8c0 2.3-3.4 4.3-3.4 4.3z" fill="#F7B928" stroke="none"/></svg>',
     herz: `<svg ${SVG_ATTR}><path d="M12 20s-7-4.4-8.6-8.6C2.2 8.2 4.2 5 7.4 5c1.9 0 3.6 1.1 4.6 2.7C13 6.1 14.7 5 16.6 5c3.2 0 5.2 3.2 4 6.4C19 15.6 12 20 12 20z"/></svg>`,
     whatsapp: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/><path fill="currentColor" d="M9.1 7.6c.2-.4.4-.4.7-.4h.5c.2 0 .4 0 .5.4l.7 1.7c.1.3 0 .5-.1.7l-.5.6c-.1.1-.2.3 0 .5.5.9 1.3 1.7 2.3 2.3.2.1.4.1.5 0l.6-.6c.2-.2.4-.2.7-.1l1.7.7c.3.1.4.3.4.5v.5c0 .3 0 .5-.4.7-.5.4-1.3.6-2 .4-2.6-.7-4.7-2.8-5.4-5.4-.2-.7 0-1.5.4-2z"/></svg>'
   };
@@ -50,13 +50,11 @@
       { datum: "2026-09-28", name: "كاوا", betrag: 75000, waehrung: "IQD" },
       { datum: "2026-09-20", name: "آزاد", betrag: 150, waehrung: "USD" }
     ],
-    ausgaben: [
+    projekte: [
       {
         datum: "2026-10-26",
         titel: { ar: "تصليح الطريق إلى جبل كاراجال", de: "Weg zum Karajal-Berg ausgebessert", ku: "چاکرنا رێکا چیایێ کاراجال", en: "Repaired the path to Mount Karajal" },
         text: { ar: "اشترينا الحصى والإسمنت، وعمل شباب العائلة يومين على الطريق.", de: "Schotter und Zement gekauft, die jungen Männer der Familie haben zwei Tage am Weg gearbeitet.", ku: "مە کەڤر و چیمەنتۆ کڕی، و گەنجێن مالباتێ دوو رۆژان ل سەر رێکێ کار کر.", en: "We bought gravel and cement, and the young men of the family worked on the path for two days." },
-        betrag: 300,
-        waehrung: "USD",
         bilder: [
           { src: "bilder/beispiel-weg-vorher.svg", text: { ar: "قبل", de: "Vorher", ku: "بەری", en: "Before" } },
           { src: "bilder/beispiel-weg.svg", text: { ar: "بعد", de: "Nachher", ku: "پشتی", en: "After" } }
@@ -66,23 +64,19 @@
         datum: "2026-10-15",
         titel: { ar: "خزان ماء جديد للبيت الكبير", de: "Neuer Wassertank für das große Haus", ku: "تانکیەکا ئاڤێ یا نوی بۆ مالا مەزن", en: "New water tank for the big house" },
         text: { ar: "خزان سعة ٢٠٠٠ لتر مع التركيب.", de: "Tank mit 2.000 Litern, inklusive Einbau.", ku: "تانکیەکا ٢٠٠٠ لیتری دگەل دانانێ.", en: "2,000-litre tank including installation." },
-        betrag: 450000,
-        waehrung: "IQD",
         bilder: ["bilder/beispiel-wasser.svg"]
       },
       {
         datum: "2026-10-05",
         titel: { ar: "مستلزمات مدرسية للأطفال", de: "Schulsachen für die Kinder", ku: "پێدڤیێن قوتابخانێ بۆ زارۆکان", en: "School supplies for the children" },
-        text: { ar: "حقائب ودفاتر وأقلام لـ ١٢ طفلاً.", de: "Taschen, Hefte und Stifte für 12 Kinder.", ku: "جانتە، دەفتەر و پێنووس بۆ ١٢ زارۆکان.", en: "Bags, notebooks and pens for 12 children." },
-        betrag: 150,
-        waehrung: "EUR"
+        text: { ar: "حقائب ودفاتر وأقلام لـ ١٢ طفلاً.", de: "Taschen, Hefte und Stifte für 12 Kinder.", ku: "جانتە، دەفتەر و پێنووس بۆ ١٢ زارۆکان.", en: "Bags, notebooks and pens for 12 children." }
       }
     ]
   };
 
   let sprache = STANDARD_SPRACHE;
   let alleSpenden = false;
-  let hochgezaehlt = false;
+  let suche = "";
   let fotoListen = [];
   let betrachter = { bilder: [], titel: "", index: 0 };
   const warnungen = new Set();
@@ -170,15 +164,6 @@
     return betrag / kurs;
   }
 
-  function ausUSD(usd, waehrung) {
-    return usd * KURSE[waehrung];
-  }
-
-  // Umgerechnete Beträge glatt runden, damit sie ruhig lesbar sind
-  function glatt(wert, waehrung) {
-    return waehrung === "IQD" ? Math.round(wert / 1000) * 1000 : Math.round(wert);
-  }
-
   // Jeder Name bekommt immer dieselbe von fünf Farben für seinen Anfangsbuchstaben
   function farbeVon(text) {
     let h = 0;
@@ -186,39 +171,17 @@
     return h % 5;
   }
 
-  // Der große Betrag zählt beim ersten Öffnen kurz hoch – ein kleiner Blickfang
-  function zeigeBetrag(el, ziel, waehrung) {
-    const ruhig = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (hochgezaehlt || ruhig || ziel <= 0 || !window.requestAnimationFrame) {
-      el.textContent = geld(ziel, waehrung);
-      return;
-    }
-    hochgezaehlt = true;
-    const start = performance.now();
-    const dauer = 1100;
-    const schritt = (jetzt) => {
-      const p = Math.min(1, (jetzt - start) / dauer);
-      el.textContent = geld(p < 1 ? Math.round(ziel * (1 - Math.pow(1 - p, 3))) : ziel, waehrung);
-      if (p < 1) requestAnimationFrame(schritt);
-    };
-    requestAnimationFrame(schritt);
-    // Sicherheitsnetz: steht der Tab im Hintergrund, pausiert die Animation – dann trotzdem den Endwert zeigen
-    setTimeout(() => { el.textContent = geld(ziel, waehrung); }, dauer + 200);
-  }
-
-  function summeUSD(liste) {
-    return liste.reduce((summe, x) => summe + inUSD(betragVon(x), waehrungVon(x)), 0);
-  }
-
   const nachDatum = (a, b) => String(b.datum || "").localeCompare(String(a.datum || ""));
 
   function daten() {
     const spenden = (DATEN && DATEN.spenden) || [];
-    const ausgaben = (DATEN && DATEN.ausgaben) || [];
-    if (E.beispieldaten && spenden.length === 0 && ausgaben.length === 0) {
-      return { beispiel: true, spenden: BEISPIEL.spenden, ausgaben: BEISPIEL.ausgaben };
+    const projekte = (DATEN && DATEN.projekte) || [];
+    // Weitere Einnahmen (z. B. Weide, Wechselgewinn) – keine Spenden, werden getrennt gezählt
+    const einnahmen = (DATEN && DATEN.einnahmen) || [];
+    if (E.beispieldaten && spenden.length === 0 && projekte.length === 0 && einnahmen.length === 0) {
+      return { beispiel: true, spenden: BEISPIEL.spenden, projekte: BEISPIEL.projekte, einnahmen: [] };
     }
-    return { beispiel: false, spenden, ausgaben };
+    return { beispiel: false, spenden, projekte, einnahmen };
   }
 
   // ---------- Seite aufbauen ----------
@@ -226,6 +189,7 @@
   function renderTexte() {
     document.querySelectorAll("[data-t]").forEach((el) => { el.textContent = t(el.dataset.t); });
     document.querySelectorAll("[data-t-aria]").forEach((el) => { el.setAttribute("aria-label", t(el.dataset.tAria)); });
+    document.querySelectorAll("[data-t-placeholder]").forEach((el) => { el.setAttribute("placeholder", t(el.dataset.tPlaceholder)); });
     document.querySelectorAll("[data-sprache]").forEach((knopf) => {
       knopf.setAttribute("aria-pressed", String(knopf.dataset.sprache === sprache));
     });
@@ -233,31 +197,26 @@
     $("jahr").textContent = zahl(new Date().getFullYear(), { useGrouping: false });
   }
 
+  // Oben steht nur, was gespendet wurde – genau je Währung, ohne Umrechnung.
+  // So ändert sich die Zahl nur bei neuen Spenden, nicht mit dem Wechselkurs.
   function renderKasse(d) {
-    const ein = inUSD(Number(E.anfangsbestand) || 0, HAUPT) + summeUSD(d.spenden);
-    const aus = summeUSD(d.ausgaben);
-    const rest = ein - aus;
+    const summen = {};
+    d.spenden.forEach((s) => {
+      const w = waehrungVon(s);
+      summen[w] = (summen[w] || 0) + betragVon(s);
+    });
+    // Hauptwährung zuerst, dann die übrigen in fester Reihenfolge
+    const reihenfolge = [HAUPT].concat(["USD", "EUR", "IQD"].filter((w) => w !== HAUPT), Object.keys(summen));
+    const waehrungen = reihenfolge.filter((w, i) => summen[w] > 0 && reihenfolge.indexOf(w) === i);
+    $("summen").innerHTML = waehrungen.length
+      ? waehrungen.map((w) => '<p class="kasse-betrag"><bdi>' + esc(geld(Math.round(summen[w] * 100) / 100, w)) + "</bdi></p>").join("")
+      : '<p class="kasse-betrag"><bdi>' + esc(geld(0, HAUPT)) + "</bdi></p>";
+    $("anzahl-spenden").textContent = t("anzahlSpenden", { n: zahl(d.spenden.length) });
 
-    zeigeBetrag($("verfuegbar"), glatt(ausUSD(rest, HAUPT), HAUPT), HAUPT);
-    $("verfuegbar-andere").innerHTML = Object.keys(KURSE)
-      .filter((w) => w !== HAUPT)
-      .map((w) => "<bdi>≈ " + esc(geld(glatt(ausUSD(rest, w), w), w)) + "</bdi>")
-      .join(" ");
-    $("summe-spenden").textContent = geld(glatt(ausUSD(ein, HAUPT), HAUPT), HAUPT);
-    $("summe-ausgaben").textContent = geld(glatt(ausUSD(aus, HAUPT), HAUPT), HAUPT);
-
-    const anteil = ein > 0 ? Math.min(1, Math.max(0, aus / ein)) : 0;
-    $("balken").style.width = (anteil * 100).toFixed(1) + "%";
-    $("anteil").textContent = t("ausgegebenAnteil", { p: zahl(anteil, { style: "percent", maximumFractionDigits: 0 }) });
-
-    const letztes = d.spenden.concat(d.ausgaben).map((x) => String(x.datum || "")).filter(Boolean).sort().pop();
+    // Datum aus daten.js (aktualisiert) – sonst das neueste Datum der Einträge
+    const letztes = d.spenden.concat(d.projekte, d.einnahmen, d.beispiel ? [] : [{ datum: E.aktualisiert }])
+      .map((x) => String(x.datum || "")).filter(Boolean).sort().pop();
     $("stand").textContent = letztes ? t("stand", { d: datumText(letztes) }) : "";
-
-    const kurs = [geld(1, "USD")]
-      .concat(Object.keys(KURSE).filter((w) => w !== "USD").map((w) => geld(KURSE[w], w)))
-      .join(" = ");
-    const kursDatum = datumText(E.kurseStand);
-    $("kurs").innerHTML = esc(t("kursHinweis") + (kursDatum ? " (" + kursDatum + ")" : "")) + "<br><bdi>" + esc(kurs) + "</bdi>";
   }
 
   // Die größten Spender: alle Spenden einer Person zusammengezählt – anonyme zählen nicht mit
@@ -281,11 +240,10 @@
   }
 
   function topHtml(person, i) {
-    const waehrungen = Object.keys(person.summen);
-    // Nur eine Währung: genauer Betrag – sonst umgerechnet in die Hauptwährung
-    const betrag = waehrungen.length === 1
-      ? geld(Math.round(person.summen[waehrungen[0]] * 100) / 100, waehrungen[0])
-      : "≈ " + geld(glatt(ausUSD(person.usd, HAUPT), HAUPT), HAUPT);
+    // Genaue Beträge je Währung, ohne Umrechnung (umgerechnet wird nur für die Reihenfolge)
+    const betrag = Object.keys(person.summen)
+      .map((w) => geld(Math.round(person.summen[w] * 100) / 100, w))
+      .join(" + ");
     return '<li class="spende">' +
       '<span class="avatar rang rang-' + (i + 1) + '" aria-hidden="true">' + esc(zahl(i + 1)) + "</span>" +
       '<span class="spende-text">' +
@@ -297,15 +255,47 @@
     "</li>";
   }
 
+  // Für die Suche: Schreibvarianten angleichen, damit z. B. "احمد" auch "أحمد" findet,
+  // "ي" auch "ی"/"ى", "ك" auch "ک"/"گ", "ة" auch "ه" – und Groß-/Kleinschreibung egal ist.
+  function suchForm(text) {
+    return String(text || "")
+      .normalize("NFKD")                                   // أ إ آ ؤ ئ → Grundbuchstabe + Hamza-Zeichen
+      .replace(/[̀-ًͯ-ٰٟـ]/g, "") // Akzente, Vokalzeichen, Hamza, Tatweel weg
+      .toLocaleLowerCase()
+      .replace(/[ٱ]/g, "ا")
+      .replace(/[ىیێ]/g, "ي")
+      .replace(/[کگ]/g, "ك")
+      .replace(/[ةە]/g, "ه")
+      .replace(/ۆ/g, "و")
+      .replace(/چ/g, "ج")
+      .replace(/ڤ/g, "ف")
+      .replace(/پ/g, "ب")
+      .replace(/ژ/g, "ز")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
   function renderSpenden(d) {
-    const liste = d.spenden.slice().sort(nachDatum);
-    const sichtbar = alleSpenden ? liste : liste.slice(0, SPENDEN_SICHTBAR);
+    const alle = d.spenden.slice().sort(nachDatum);
+    const begriff = suchForm(suche);
+    // Jedes eingegebene Wort muss im Namen vorkommen (Reihenfolge egal)
+    const woerter = begriff ? begriff.split(" ") : [];
+    const liste = woerter.length
+      ? alle.filter((s) => {
+          const name = suchForm(s.anonym ? "" : s.name);
+          return woerter.every((w) => name.includes(w));
+        })
+      : alle;
+    const sichtbar = woerter.length || alleSpenden ? liste : liste.slice(0, SPENDEN_SICHTBAR);
     $("spenden-liste").innerHTML = sichtbar.length
       ? sichtbar.map(spendeHtml).join("")
-      : '<li class="leer">' + esc(t("keineSpenden")) + "</li>";
+      : '<li class="leer">' + esc(t(woerter.length ? "keineTreffer" : "keineSpenden")) + "</li>";
+
+    $("suche-info").textContent = woerter.length && liste.length ? t("treffer", { n: zahl(liste.length) }) : "";
+    $("suche-leeren").hidden = !suche;
 
     const mehr = $("spenden-mehr");
-    mehr.hidden = liste.length <= SPENDEN_SICHTBAR;
+    mehr.hidden = woerter.length > 0 || liste.length <= SPENDEN_SICHTBAR;
     mehr.textContent = alleSpenden ? t("wenigerZeigen") : t("alleSpenden", { n: zahl(liste.length) });
     mehr.setAttribute("aria-expanded", String(alleSpenden));
   }
@@ -321,18 +311,42 @@
           '<span class="spende-name"><bdi>' + esc(anonym ? t("anonym") : name) + "</bdi></span>" +
           '<bdi class="spende-betrag">' + esc(geld(betragVon(s), waehrungVon(s))) + "</bdi>" +
         "</span>" +
-        '<span class="spende-klein">' + esc(datumText(s.datum)) + "</span>" +
+        (s.datum ? '<span class="spende-klein">' + esc(datumText(s.datum)) + "</span>" : "") +
         (s.notiz ? '<span class="spende-klein">' + esc(lokal(s.notiz)) + "</span>" : "") +
       "</span>" +
     "</li>";
   }
 
-  function renderAusgaben(d) {
+  function renderEinnahmen(d) {
+    $("einnahmen").hidden = d.einnahmen.length === 0;
+    $("einnahmen-liste").innerHTML = d.einnahmen.map((e) => (
+      '<li class="spende">' +
+        '<span class="avatar avatar-einnahme" aria-hidden="true">+</span>' +
+        '<span class="spende-text">' +
+          '<span class="spende-zeile">' +
+            '<span class="spende-name"><bdi>' + esc(lokal(e.titel)) + "</bdi></span>" +
+            '<bdi class="spende-betrag">' + esc(geld(betragVon(e), waehrungVon(e))) + "</bdi>" +
+          "</span>" +
+          (e.datum ? '<span class="spende-klein">' + esc(datumText(e.datum)) + "</span>" : "") +
+          (e.notiz ? '<span class="spende-klein">' + esc(lokal(e.notiz)) + "</span>" : "") +
+        "</span>" +
+      "</li>"
+    )).join("");
+    // Summe je Währung, genau und ohne Umrechnung
+    const summen = {};
+    d.einnahmen.forEach((e) => { const w = waehrungVon(e); summen[w] = (summen[w] || 0) + betragVon(e); });
+    $("einnahmen-summe").innerHTML = d.einnahmen.length
+      ? esc(t("einnahmenSumme")) + " " + Object.keys(summen).map((w) => "<bdi>" + esc(geld(summen[w], w)) + "</bdi>").join(" + ")
+      : "";
+  }
+
+  // Arbeiten und Projekte: Text und Fotos, ohne Beträge
+  function renderProjekte(d) {
     fotoListen = [];
-    const liste = d.ausgaben.slice().sort(nachDatum);
+    const liste = d.projekte.slice().sort(nachDatum);
     $("beitraege").innerHTML = liste.length
       ? liste.map(beitragHtml).join("")
-      : '<p class="leer">' + esc(t("keineAusgaben")) + "</p>";
+      : '<p class="leer">' + esc(t("keineProjekte")) + "</p>";
   }
 
   function beitragHtml(a) {
@@ -342,9 +356,6 @@
       .filter((b) => b && b.src)
       .map((b) => ({ src: b.src, text: lokal(b.text) }));
     const nr = fotoListen.push({ bilder, titel }) - 1;
-    const betrag = betragVon(a) > 0
-      ? '<p class="beitrag-betrag"><span class="betrag-aus">' + esc(t("ausgegebenBetrag")) + " <bdi>" + esc(geld(betragVon(a), waehrungVon(a))) + "</bdi></span></p>"
-      : "";
     return '<article class="beitrag">' +
       '<div class="beitrag-inhalt">' +
         '<div class="beitrag-kopf">' +
@@ -353,10 +364,20 @@
         "</div>" +
         "<h3>" + esc(titel) + "</h3>" +
         (a.text ? "<p>" + esc(lokal(a.text)) + "</p>" : "") +
-        betrag +
       "</div>" +
       fotosHtml(bilder, nr, titel) +
+      // Wie bei Facebook: unter jedem Beitrag ein Knopf zum Teilen
+      '<div class="beitrag-aktionen">' +
+        '<a class="aktion" href="' + esc("https://wa.me/?text=" + encodeURIComponent(titel + "\n" + teilAdresse() + "#projekte")) + '" target="_blank" rel="noopener">' +
+          ICON.whatsapp + "<span>" + esc(t("teilenWhatsapp")) + "</span>" +
+        "</a>" +
+      "</div>" +
     "</article>";
+  }
+
+  // Videos erkennt die Seite an der Dateiendung (z. B. bilder/projekte/video-1.mp4)
+  function istVideo(src) {
+    return /\.(mp4|webm|mov|m4v)$/i.test(String(src || "").split(/[?#]/)[0]);
   }
 
   function fotosHtml(bilder, nr, titel) {
@@ -365,8 +386,15 @@
     return '<div class="fotos fotos-' + zeigen.length + '">' +
       zeigen.map((b, i) => {
         const mehr = i === 3 && bilder.length > 4 ? '<span class="foto-mehr">+' + esc(zahl(bilder.length - 4)) + "</span>" : "";
-        return '<button type="button" class="foto" data-beitrag="' + nr + '" data-bild="' + i + '" aria-label="' + esc(t("fotoOeffnen") + ": " + (b.text || titel)) + '">' +
-          '<img src="' + esc(b.src) + '" alt="" loading="lazy" decoding="async">' + mehr +
+        const video = istVideo(b.src);
+        // Bei Videos zeigt "#t=0.5" ein Standbild als Vorschau, abgespielt wird erst im Betrachter
+        const vorschau = video
+          ? '<video src="' + esc(b.src) + '#t=0.5" preload="metadata" muted playsinline tabindex="-1" aria-hidden="true"></video>' +
+            (mehr ? "" : '<span class="foto-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>')
+          : '<img src="' + esc(b.src) + '" alt="" loading="lazy" decoding="async">';
+        const label = t(video ? "videoAbspielen" : "fotoOeffnen") + ": " + (b.text || titel);
+        return '<button type="button" class="foto" data-beitrag="' + nr + '" data-bild="' + i + '" aria-label="' + esc(label) + '">' +
+          vorschau + mehr +
         "</button>";
       }).join("") +
     "</div>";
@@ -390,7 +418,7 @@
       "</dl>";
     }
     if (hatPaypal) {
-      html += '<a class="knopf knopf-oliv knopf-block" href="' + esc(konto.paypal) + '" target="_blank" rel="noopener">' + ICON.herz + "<span>" + esc(t("paypal")) + "</span></a>";
+      html += '<a class="knopf knopf-blau knopf-block" href="' + esc(konto.paypal) + '" target="_blank" rel="noopener">' + ICON.herz + "<span>" + esc(t("paypal")) + "</span></a>";
     }
     if (!hatKonto && !hatPaypal) {
       html += "<p>" + esc(waLink ? t("spendenBald") : t("spendenBaldOhneWhatsapp")) + "</p>";
@@ -437,7 +465,8 @@
     renderKasse(d);
     renderTopSpender(d);
     renderSpenden(d);
-    renderAusgaben(d);
+    renderEinnahmen(d);
+    renderProjekte(d);
     renderSpendenWie(d.beispiel);
     renderTeilen();
   }
@@ -514,10 +543,31 @@
     dialog.showModal();
   }
 
+  function stoppeVideo() {
+    const vid = $("betrachter-video");
+    vid.pause();
+    vid.removeAttribute("src");
+    vid.load();
+    vid.hidden = true;
+  }
+
   function zeigeFoto() {
     const bild = betrachter.bilder[betrachter.index];
     const img = $("betrachter-bild");
-    img.src = bild.src;
+    if (istVideo(bild.src)) {
+      img.hidden = true;
+      img.removeAttribute("src");
+      const vid = $("betrachter-video");
+      vid.hidden = false;
+      vid.src = bild.src;
+      vid.setAttribute("aria-label", bild.text || betrachter.titel);
+      const start = vid.play();
+      if (start && start.catch) start.catch(() => { /* Browser erlaubt kein Autoplay – dann tippt man auf Play */ });
+    } else {
+      stoppeVideo();
+      img.hidden = false;
+      img.src = bild.src;
+    }
     img.alt = bild.text || betrachter.titel;
     $("betrachter-text").textContent = bild.text ? betrachter.titel + " – " + bild.text : betrachter.titel;
     const mehrere = betrachter.bilder.length > 1;
@@ -538,6 +588,25 @@
   function bindeEreignisse() {
     document.querySelectorAll("[data-sprache]").forEach((knopf) => {
       knopf.addEventListener("click", () => setzeSprache(knopf.dataset.sprache, true));
+    });
+
+    // Suche: Liste bei jedem Tastendruck neu filtern
+    const suchfeld = $("suche");
+    suchfeld.addEventListener("input", () => {
+      suche = suchfeld.value;
+      renderSpenden(daten());
+    });
+    $("suche-leeren").addEventListener("click", () => {
+      suchfeld.value = "";
+      suche = "";
+      renderSpenden(daten());
+      suchfeld.focus();
+    });
+    // Reiter "Suchen": zur Liste springen und gleich ins Suchfeld schreiben
+    $("reiter-suchen").addEventListener("click", (ereignis) => {
+      ereignis.preventDefault();
+      $("spenden").scrollIntoView({ block: "start" });
+      suchfeld.focus({ preventScroll: true });
     });
 
     $("spenden-mehr").addEventListener("click", () => {
@@ -567,6 +636,8 @@
     const dialog = $("bildbetrachter");
     const rtl = () => SPRACHEN[sprache].dir === "rtl";
     $("betrachter-zu").addEventListener("click", () => dialog.close());
+    // Beim Schließen (auch mit Esc) das Video anhalten, damit es nicht im Hintergrund weiterläuft
+    dialog.addEventListener("close", stoppeVideo);
     $("betrachter-zurueck").addEventListener("click", () => blaettern(-1));
     $("betrachter-weiter").addEventListener("click", () => blaettern(1));
     dialog.addEventListener("click", (ereignis) => {
