@@ -203,16 +203,16 @@ window.QAIDY_DATEN = {
     {
       datum: "2026-12-18",
       titel: {
-        ar: "بناء الطريق والجدران الحجرية وعبّارة الماء",
-        de: "Weg, Steinmauern und Wasserdurchlass gebaut",
-        ku: "ئاڤاکرنا رێکێ، دیوارێن بەری و بۆریێن ئاڤێ",
-        en: "Built the path, stone walls and a water culvert"
+        ar: "بناء الطريق والجدران الحجرية وعبّارة الماء والمقاعد",
+        de: "Weg, Steinmauern, Wasserdurchlass und Sitzplätze gebaut",
+        ku: "ئاڤاکرنا رێکێ، دیوارێن بەری، بۆریێن ئاڤێ و جهێن رونشتنێ",
+        en: "Built the path, stone walls, a water culvert and seating"
       },
       text: {
-        ar: "بفضل تبرعاتكم بُني طريق بجدران من الحجر، ووُضعت أنابيب تحت الطريق ليجري فيها الماء.",
-        de: "Mit euren Spenden wurde ein Weg mit Steinmauern gebaut. Unter dem Weg liegen jetzt Rohre, durch die das Wasser abfließt.",
-        ku: "ب سایا بەخشینێن هەوە رێکەک ب دیوارێن بەری هاتە ئاڤاکرن، و بۆری ل بن رێکێ هاتنە دانان دا ئاڤ تێدا بچیت.",
-        en: "Thanks to your donations a path with stone walls was built, with pipes underneath so the water can drain away."
+        ar: "بفضل تبرعاتكم بُني طريق بجدران من الحجر، ووُضعت أنابيب تحت الطريق ليجري فيها الماء. وبُني أيضاً حوالي ١٥٠ مقعداً للرجال و١٥٠ مقعداً للنساء.",
+        de: "Mit euren Spenden wurde ein Weg mit Steinmauern gebaut. Unter dem Weg liegen jetzt Rohre, durch die das Wasser abfließt. Außerdem wurden ungefähr 150 Sitzplätze für Männer und 150 Sitzplätze für Frauen gebaut.",
+        ku: "ب سایا بەخشینێن هەوە رێکەک ب دیوارێن بەری هاتە ئاڤاکرن، و بۆری ل بن رێکێ هاتنە دانان دا ئاڤ تێدا بچیت. هەروەسا نێزیکی ١٥٠ جهێن رونشتنێ بۆ زەلامان و ١٥٠ جهێن رونشتنێ بۆ ئافرەتان هاتنە ئاڤاکرن.",
+        en: "Thanks to your donations a path with stone walls was built, with pipes underneath so the water can drain away. About 150 seats for men and 150 seats for women were also built."
       },
       bilder: [
         // Die drei neuesten Fotos zuerst
