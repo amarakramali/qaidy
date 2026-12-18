@@ -211,6 +211,8 @@ window.QAIDY_DATEN = {
         en: "Thanks to your donations a path with stone walls was built, with pipes underneath so the water can drain away."
       },
       bilder: [
+        // Die drei neuesten Fotos zuerst
+        "bilder/projekte/foto-8.jpg", "bilder/projekte/foto-9.jpg", "bilder/projekte/foto-10.jpg",
         "bilder/projekte/foto-1.jpg", "bilder/projekte/foto-2.jpg", "bilder/projekte/foto-3.jpg",
         "bilder/projekte/foto-4.jpg", "bilder/projekte/foto-5.jpg", "bilder/projekte/foto-6.jpg",
         "bilder/projekte/foto-7.jpg"

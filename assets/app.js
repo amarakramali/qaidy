@@ -164,12 +164,6 @@
     return betrag / kurs;
   }
 
-  // Jeder Name bekommt immer dieselbe von fünf Farben für seinen Anfangsbuchstaben
-  function farbeVon(text) {
-    let h = 0;
-    for (const z of text) h = (h * 31 + z.codePointAt(0)) >>> 0;
-    return h % 5;
-  }
 
   const nachDatum = (a, b) => String(b.datum || "").localeCompare(String(a.datum || ""));
 
@@ -245,7 +239,7 @@
       .map((w) => geld(Math.round(person.summen[w] * 100) / 100, w))
       .join(" + ");
     return '<li class="spende">' +
-      '<span class="avatar rang rang-' + (i + 1) + '" aria-hidden="true">' + esc(zahl(i + 1)) + "</span>" +
+      '<span class="avatar" aria-hidden="true">' + esc(zahl(i + 1)) + "</span>" +
       '<span class="spende-text">' +
         '<span class="spende-zeile">' +
           '<span class="spende-name"><bdi>' + esc(person.name) + "</bdi></span>" +
@@ -305,7 +299,7 @@
     const anonym = Boolean(s.anonym) || !name;
     const zeichen = anonym ? "♥" : Array.from(name)[0].toUpperCase();
     return '<li class="spende">' +
-      '<span class="avatar ' + (anonym ? "avatar-anonym" : "farbe-" + farbeVon(name)) + '" aria-hidden="true">' + esc(zeichen) + "</span>" +
+      '<span class="avatar" aria-hidden="true">' + esc(zeichen) + "</span>" +
       '<span class="spende-text">' +
         '<span class="spende-zeile">' +
           '<span class="spende-name"><bdi>' + esc(anonym ? t("anonym") : name) + "</bdi></span>" +
@@ -469,6 +463,7 @@
     renderProjekte(d);
     renderSpendenWie(d.beispiel);
     renderTeilen();
+    nachDemAufbau();
   }
 
   // Titelbild aus daten.js – leer gelassen zeigt die Seite stattdessen gemalte Berge
@@ -659,7 +654,78 @@
     });
   }
 
+  // ---------- Bewegung ----------
+
+  const RUHIG = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // Fotos weich einblenden, sobald sie geladen sind
+  function fotosEinblenden() {
+    document.querySelectorAll(".foto img:not(.geladen)").forEach((img) => {
+      const fertig = () => img.classList.add("geladen");
+      if (img.complete) fertig();
+      else {
+        img.addEventListener("load", fertig, { once: true });
+        img.addEventListener("error", fertig, { once: true });
+      }
+    });
+  }
+
+  // Karten gleiten beim Scrollen herein – nur einmal, danach bleiben sie stehen
+  let gleitBeobachter = null;
+  function kartenGleiten() {
+    if (RUHIG || !("IntersectionObserver" in window)) return;
+    if (!gleitBeobachter) {
+      gleitBeobachter = new IntersectionObserver((eintraege) => {
+        eintraege.forEach((e) => {
+          if (e.isIntersecting) {
+            e.target.classList.add("da");
+            gleitBeobachter.unobserve(e.target);
+          }
+        });
+      }, { rootMargin: "0px 0px -40px 0px" });
+    }
+    document.querySelectorAll(".feed > .karte, .projekte > .karte, .beitrag").forEach((el) => {
+      if (el.classList.contains("gleiten")) return;
+      // Was beim Öffnen schon zu sehen ist, steht sofort da
+      const oben = el.getBoundingClientRect().top;
+      el.classList.add("gleiten");
+      if (oben < window.innerHeight) el.classList.add("da");
+      else gleitBeobachter.observe(el);
+    });
+  }
+
+  // Aktiven Reiter beim Scrollen mitführen
+  const REITER_BEREICHE = [
+    ["kasse", "#kasse"], ["top-spender", "#kasse"],
+    ["spenden", "#spenden"], ["einnahmen", "#spenden"],
+    ["projekte", "#projekte"],
+    ["spenden-wie", "#teilen"], ["teilen", "#teilen"]
+  ];
+  function reiterMitfuehren() {
+    const leiste = document.querySelector(".reiter");
+    const grenze = (leiste ? leiste.offsetHeight : 60) + 24;
+    let aktiv = null;
+    REITER_BEREICHE.forEach(([id, ziel]) => {
+      const el = $(id);
+      if (el && !el.hidden && el.getBoundingClientRect().top <= grenze) aktiv = ziel;
+    });
+    document.querySelectorAll(".reiter-link").forEach((a) => {
+      if (a.getAttribute("href") === aktiv) a.setAttribute("aria-current", "true");
+      else a.removeAttribute("aria-current");
+    });
+  }
+  let reiterGeplant = false;
+  window.addEventListener("scroll", () => {
+    if (reiterGeplant) return;
+    reiterGeplant = true;
+    requestAnimationFrame(() => { reiterGeplant = false; reiterMitfuehren(); });
+  }, { passive: true });
+
+  // Nach jedem Neuaufbau (z. B. Sprachwechsel) Fotos und Karten wieder versorgen
+  const nachDemAufbau = () => { fotosEinblenden(); kartenGleiten(); reiterMitfuehren(); };
+
+  document.documentElement.classList.add("js");
   bindeEreignisse();
   renderTitelbild();
-  setzeSprache(startSprache(), false);
+  setzeSprache(startSprache(), false); // ruft am Ende nachDemAufbau() auf
 })();

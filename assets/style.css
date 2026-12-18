@@ -138,14 +138,9 @@ svg { flex: none; }
 .spenden-liste { margin: 0; padding: 0; list-style: none; }
 .spende { display: flex; align-items: center; gap: 12px; padding: 10px 0; }
 .spende + .spende { border-top: 1px solid var(--rand-hell); }
-.avatar { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; font-size: 1.25rem; font-weight: 800; }
-.farbe-0 { background: #E7F3FF; color: #0B5FCC; }
-.farbe-1 { background: #E6F4EA; color: #1E7B34; }
-.farbe-2 { background: #FEF1E6; color: #A34A00; }
-.farbe-3 { background: #F1EAFB; color: #6A3DB8; }
-.farbe-4 { background: #E3F5F5; color: #0E6E6E; }
-.avatar-anonym { background: var(--gold-hell); color: var(--gold-text); }
-.avatar-einnahme { background: var(--blau-hell); color: var(--blau); font-size: 1.6rem; }
+/* Alle Spender in derselben Farbe – niemand wird hervorgehoben */
+.avatar { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--blau-hell); color: var(--blau-dunkel); font-size: 1.25rem; font-weight: 800; }
+.avatar-einnahme { font-size: 1.6rem; }
 .spende-text { flex: 1; min-width: 0; display: flex; flex-direction: column; }
 /* Name und Betrag in einer Zeile – wird es zu eng, rutscht der Betrag darunter */
 .spende-zeile { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 12px; }
@@ -167,11 +162,6 @@ svg { flex: none; }
 .karte .suche-info { margin: 4px 4px 0; color: var(--blau-dunkel); font-weight: 700; }
 .karte .suche-info:empty { margin: 0; }
 
-/* Platz 1 bis 3 wie Gold, Silber und Bronze */
-.rang { background: var(--rand-hell); color: var(--leise); }
-.rang-1 { background: var(--gold); color: #4A3200; }
-.rang-2 { background: #D5DBE1; color: #39414A; }
-.rang-3 { background: #E9B48E; color: #5E2E12; }
 
 /* ---------- Projekte: wie Beiträge bei Facebook ---------- */
 .projekte { display: grid; gap: 14px; }
@@ -259,6 +249,33 @@ svg { flex: none; }
 .fehler-seite { margin-top: 12vh; text-align: center; }
 .fehler-seite .profil { margin: 0 auto 8px; }
 
+/* ---------- Bewegung: weich und ruhig ---------- */
+body { -webkit-tap-highlight-color: transparent; }
+.sprachen button, .reiter-link, .knopf, .aktion, .suche-leeren, .betrachter-knopf, .foto img, .foto video {
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, filter 0.2s ease, transform 0.15s ease, opacity 0.45s ease;
+}
+/* Beim Antippen gibt der Knopf kurz nach – man merkt, dass etwas passiert */
+.sprachen button:active, .knopf:active, .aktion:active, .reiter-link:active, .suche-leeren:active { transform: scale(0.97); }
+.foto:active img, .foto:active video { transform: scale(0.98); }
+
+/* Der Reiter des Bereichs, in dem man gerade ist, wird blau unterstrichen */
+.reiter-link[aria-current="true"] { border-bottom-color: var(--blau); color: var(--blau); }
+
+/* Karten gleiten beim Scrollen sanft herein (nur wenn das Programm läuft) */
+.js .gleiten { opacity: 0; transform: translateY(18px); transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.js .gleiten.da { opacity: 1; transform: none; }
+
+/* Fotos erscheinen weich, statt plötzlich aufzuploppen */
+.js .foto img { opacity: 0; }
+.js .foto img.geladen { opacity: 1; }
+
+/* Großbild öffnet sich weich */
+.betrachter[open] { animation: einblenden 0.22s ease; }
+.betrachter-flaeche img, .betrachter-flaeche video { animation: einblenden 0.25s ease; }
+@keyframes einblenden { from { opacity: 0; } to { opacity: 1; } }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+  .js .gleiten { opacity: 1; transform: none; }
 }
