@@ -17,7 +17,7 @@
     ku: { html: "ku-Arab", dir: "rtl", locale: "ar-IQ", datum: "kurz" },
     en: { html: "en", dir: "ltr", locale: "en-GB", datum: "lang" }
   };
-  const STANDARD_SPRACHE = "ar";
+  const STANDARD_SPRACHE = "ar"; // Startsprache der Seite
   const SPENDEN_SICHTBAR = 8;
   // So viele größte Spender stehen oben (daten.js: topSpender, 0 = ausblenden)
   const TOP_ANZAHL = E.topSpender == null ? 5 : Math.max(0, Math.floor(Number(E.topSpender)) || 0);
@@ -438,10 +438,8 @@
   function startSprache() {
     const ausLink = new URLSearchParams(location.search).get("lang");
     if (SPRACHEN[ausLink]) return ausLink;
-    try {
-      const gemerkt = localStorage.getItem("qaidy-sprache");
-      if (SPRACHEN[gemerkt]) return gemerkt;
-    } catch (fehler) { /* z. B. privater Modus */ }
+    // Ohne ?lang= im Link startet die Seite immer auf Arabisch (Wunsch der Familie) –
+    // die zuletzt gewählte Sprache wird absichtlich NICHT gemerkt.
     return STANDARD_SPRACHE;
   }
 
@@ -450,7 +448,6 @@
     document.documentElement.lang = SPRACHEN[sprache].html;
     document.documentElement.dir = SPRACHEN[sprache].dir;
     if (merken) {
-      try { localStorage.setItem("qaidy-sprache", sprache); } catch (fehler) { /* z. B. privater Modus */ }
       try {
         const url = new URL(location.href);
         if (sprache === STANDARD_SPRACHE) url.searchParams.delete("lang");
