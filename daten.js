@@ -65,7 +65,9 @@ window.QAIDY_DATEN = {
   },
 
   // -------------------------------------------------------------------
-  // SPENDEN – Reihenfolge egal, die Seite sortiert nach Datum.
+  // SPENDEN – Spenden mit Datum sortiert die Seite nach Datum (neueste zuerst).
+  // Spenden OHNE Datum erscheinen genau in der Reihenfolge wie hier:
+  // darum jede NEUE Liste ganz oben eintragen, dann steht sie auf der Seite oben.
   // waehrung: "USD", "IQD" oder "EUR"
   // -------------------------------------------------------------------
   spenden: [
@@ -73,6 +75,29 @@ window.QAIDY_DATEN = {
     // { datum: "2026-11-01", name: "أحمد", betrag: 100, waehrung: "USD" },
     // { datum: "2026-11-03", name: "Layla", betrag: 50, waehrung: "EUR", notiz: "Für den Weg" },
     // Die Listen unten haben kein Datum – darum steht bei diesen Spenden keins.
+
+    // ---- Neue Liste „خێرا خەلکێ گوندێ سینا“ (Spenden der Leute aus dem Dorf Sina), Nr. 1–20 ----
+    // Zwei weitere Listen mit demselben Titel waren schon komplett erfasst und sind NICHT nochmal eingetragen.
+    { name: "زهير عيدو مراد", betrag: 100, waehrung: "EUR" },   // Sina Nr. 1
+    { name: "عارف كورو", betrag: 100, waehrung: "EUR" },   // Sina Nr. 2
+    { name: "نوري مصطو", betrag: 100, waehrung: "EUR" },   // Sina Nr. 3
+    { name: "حجي شيخ ناصر", betrag: 100, waehrung: "EUR" },   // Sina Nr. 4
+    { name: "صالح مراد", betrag: 100, waehrung: "EUR" },   // Sina Nr. 5
+    { name: "انور كمال خمو", betrag: 100, waehrung: "EUR" },   // Sina Nr. 6
+    { name: "مزگين شكري", betrag: 100, waehrung: "EUR" },   // Sina Nr. 7
+    { name: "حميد عمر وإخوانه", betrag: 200, waehrung: "EUR" },   // Sina Nr. 8
+    { name: "ديار فرحان سليمان", betrag: 100, waehrung: "EUR" },   // Sina Nr. 9
+    { name: "سليم سمو عبو", betrag: 50, waehrung: "EUR" },   // Sina Nr. 10
+    { name: "دخيل مشور عبو", betrag: 50, waehrung: "EUR" },   // Sina Nr. 11
+    { name: "سلام محمود اوصمان", betrag: 50, waehrung: "EUR" },   // Sina Nr. 12
+    { name: "اسكندر سمو عبو", betrag: 50, waehrung: "EUR" },   // Sina Nr. 13
+    { name: "سينو طيار اودي", betrag: 50, waehrung: "EUR" },   // Sina Nr. 14
+    { name: "آرام عيدان يوسف", betrag: 50, waehrung: "EUR" },   // Sina Nr. 15
+    { name: "سلام موسو نعمو", betrag: 50, waehrung: "EUR" },   // Sina Nr. 16
+    { name: "صباح سالم جيجو", betrag: 50, waehrung: "EUR" },   // Sina Nr. 17
+    { name: "هاني فايق داود", betrag: 50, waehrung: "EUR" },   // Sina Nr. 18
+    { name: "انور نجمان فرخي", betrag: 50, waehrung: "EUR" },   // Sina Nr. 19
+    { name: "مشكو ابو خلف", betrag: 50, waehrung: "EUR" },   // Sina Nr. 20
 
     // ---- Euro-Liste (Nr. 1–53, Nr. 41 steht zweimal) ----
     { name: "كريم ميرزا حسين", betrag: 100, waehrung: "EUR" },   // Nr. 1
@@ -129,29 +154,6 @@ window.QAIDY_DATEN = {
     { name: "نذير عبو سليم", betrag: 100, waehrung: "EUR" },   // Nr. 51
     { name: "محسن سعيد", betrag: 100, waehrung: "EUR" },   // Nr. 52
     { name: "باسم خمو", betrag: 50, waehrung: "EUR" },   // Nr. 53
-
-    // ---- Neue Liste „خێرا خەلکێ گوندێ سینا“ (Spenden der Leute aus dem Dorf Sina), Nr. 1–20 ----
-    // Zwei weitere Listen mit demselben Titel waren schon komplett erfasst und sind NICHT nochmal eingetragen.
-    { name: "زهير عيدو مراد", betrag: 100, waehrung: "EUR" },   // Sina Nr. 1
-    { name: "عارف كورو", betrag: 100, waehrung: "EUR" },   // Sina Nr. 2
-    { name: "نوري مصطو", betrag: 100, waehrung: "EUR" },   // Sina Nr. 3
-    { name: "حجي شيخ ناصر", betrag: 100, waehrung: "EUR" },   // Sina Nr. 4
-    { name: "صالح مراد", betrag: 100, waehrung: "EUR" },   // Sina Nr. 5
-    { name: "انور كمال خمو", betrag: 100, waehrung: "EUR" },   // Sina Nr. 6
-    { name: "مزگين شكري", betrag: 100, waehrung: "EUR" },   // Sina Nr. 7
-    { name: "حميد عمر وإخوانه", betrag: 200, waehrung: "EUR" },   // Sina Nr. 8
-    { name: "ديار فرحان سليمان", betrag: 100, waehrung: "EUR" },   // Sina Nr. 9
-    { name: "سليم سمو عبو", betrag: 50, waehrung: "EUR" },   // Sina Nr. 10
-    { name: "دخيل مشور عبو", betrag: 50, waehrung: "EUR" },   // Sina Nr. 11
-    { name: "سلام محمود اوصمان", betrag: 50, waehrung: "EUR" },   // Sina Nr. 12
-    { name: "اسكندر سمو عبو", betrag: 50, waehrung: "EUR" },   // Sina Nr. 13
-    { name: "سينو طيار اودي", betrag: 50, waehrung: "EUR" },   // Sina Nr. 14
-    { name: "آرام عيدان يوسف", betrag: 50, waehrung: "EUR" },   // Sina Nr. 15
-    { name: "سلام موسو نعمو", betrag: 50, waehrung: "EUR" },   // Sina Nr. 16
-    { name: "صباح سالم جيجو", betrag: 50, waehrung: "EUR" },   // Sina Nr. 17
-    { name: "هاني فايق داود", betrag: 50, waehrung: "EUR" },   // Sina Nr. 18
-    { name: "انور نجمان فرخي", betrag: 50, waehrung: "EUR" },   // Sina Nr. 19
-    { name: "مشكو ابو خلف", betrag: 50, waehrung: "EUR" },   // Sina Nr. 20
 
     // ---- Dollar-Liste ----
     { name: "عصمت سعيد فخري وإخوانه", betrag: 200, waehrung: "USD" },   // Nr. 1
