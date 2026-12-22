@@ -64,8 +64,6 @@ window.QAIDY_TEXTE = {
     schliessen: "إغلاق",
     zurueck: "السابق",
     weiter: "التالي",
-    datenschutzTitel: "الخصوصية",
-    datenschutzText: "نحسب عدد زيارات هذه الصفحة بواسطة GoatCounter، من دون ملفات تعريف الارتباط (كوكيز) ومن دون أسماء. تُسجَّل فقط الصفحة المفتوحة ووقت الزيارة والموقع الذي جاء منه الزائر ونوع المتصفح والجهاز وحجم الشاشة والبلد. يُستخدم عنوان IP لمدة أقصاها ٨ ساعات حتى لا تُحسب الزيارة مرتين، ولا يُحفظ بعد ذلك.",
     fusszeile: "صُنع بمحبة من أجل قايدي."
   },
 
@@ -127,8 +125,6 @@ window.QAIDY_TEXTE = {
     schliessen: "Schließen",
     zurueck: "Zurück",
     weiter: "Weiter",
-    datenschutzTitel: "Datenschutz",
-    datenschutzText: "Wir zählen die Besuche dieser Seite mit GoatCounter – ohne Cookies und ohne Namen. Erfasst werden nur die geöffnete Seite, die Uhrzeit, die Seite, von der jemand kommt, Browser, Gerät, Bildschirmgröße und Land. Die IP-Adresse wird höchstens 8 Stunden verwendet, damit ein Besuch nicht doppelt zählt, und danach nicht gespeichert.",
     fusszeile: "Mit Liebe für Qaidy gemacht."
   },
 
@@ -191,8 +187,6 @@ window.QAIDY_TEXTE = {
     schliessen: "گرتن",
     zurueck: "پێشتر",
     weiter: "پاشتر",
-    datenschutzTitel: "پاراستنا داتایان",
-    datenschutzText: "ئەم هژمارا سەرەدانێن ڤێ پەڕێ ب GoatCounter دهژمێرین، بێ کوکیز و بێ ناڤ. ب تنێ پەڕێ ڤەکری، دەمێ سەرەدانێ، ئەو مالپەڕێ سەرەدەر ژێ هاتی، جۆرێ وێبگەڕ و ئامیرەی، مەزناهیا شاشێ و وەلات دهێنە تۆمارکرن. ناڤونیشانێ IP پتریا وێ ٨ دەمژمێران دهێتە بکارئینان دا سەرەدان دوو جاران نەهێتە هژمارتن، و پشتی هنگی ناهێتە پاراستن.",
     fusszeile: "ب حەژێکرن بۆ قایدی هاتیە چێکرن."
   },
 
@@ -254,8 +248,6 @@ window.QAIDY_TEXTE = {
     schliessen: "Close",
     zurueck: "Previous",
     weiter: "Next",
-    datenschutzTitel: "Privacy",
-    datenschutzText: "We count visits to this page with GoatCounter – without cookies and without names. Only the page opened, the time, the site a visitor came from, browser, device, screen size and country are recorded. The IP address is used for at most 8 hours so that a visit isn't counted twice, and is not stored after that.",
     fusszeile: "Made with love for Qaidy."
   }
 };

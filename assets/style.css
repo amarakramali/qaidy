@@ -227,9 +227,6 @@ svg { flex: none; }
 .fuss-logo svg { width: 30px; height: 30px; }
 .fuss p { margin: 4px 0; }
 .fuss-name { margin-top: 8px !important; color: var(--text); font-size: 1.15rem; font-weight: 800; }
-.datenschutz { margin-top: 12px; }
-.datenschutz summary { display: inline-block; padding: 10px 14px; cursor: pointer; text-decoration: underline; }
-.datenschutz p { max-width: 560px; margin: 4px auto 8px; text-align: start; }
 .fuss-klein { margin-top: 10px !important; font-size: 0.88rem; }
 
 /* ---------- Bildbetrachter (Fotos und Videos im Großbild) ---------- */
