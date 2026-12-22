@@ -134,11 +134,12 @@
 
   function datumText(iso) {
     const teile = String(iso || "").split("-").map(Number);
-    if (teile.length !== 3 || teile.some((z) => !z)) return "";
+    if (teile.length < 2 || teile.length > 3 || teile.some((z) => !z)) return "";
     const optionen = SPRACHEN[sprache].datum === "kurz"
       ? { day: "numeric", month: "numeric", year: "numeric" }
       : { day: "numeric", month: "long", year: "numeric" };
-    return new Intl.DateTimeFormat(SPRACHEN[sprache].locale, optionen).format(new Date(teile[0], teile[1] - 1, teile[2]));
+    if (teile.length === 2) delete optionen.day; // nur Monat bekannt, z. B. "2026-12"
+    return new Intl.DateTimeFormat(SPRACHEN[sprache].locale, optionen).format(new Date(teile[0], teile[1] - 1, teile[2] || 1));
   }
 
   function waehrungVon(eintrag) {

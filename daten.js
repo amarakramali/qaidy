@@ -45,7 +45,7 @@ window.QAIDY_DATEN = {
     },
 
     // Datum für „Zuletzt aktualisiert“, wenn die Einträge selbst kein Datum haben.
-    aktualisiert: "2026-12-13",
+    aktualisiert: "2026-12-22",
 
     // WhatsApp-Nummer für Fragen: mit Ländervorwahl, ohne + und ohne Leerzeichen,
     // z. B. "4917612345678". Leer lassen = kein WhatsApp-Knopf.
@@ -65,6 +65,8 @@ window.QAIDY_DATEN = {
   },
 
   // -------------------------------------------------------------------
+  // JEDE neue Spende bekommt den Monat, in dem sie eingegangen ist: datum: "2026-12"
+  // (ein genauer Tag geht auch: datum: "2026-12-22").
   // SPENDEN – Spenden mit Datum sortiert die Seite nach Datum (neueste zuerst).
   // Spenden OHNE Datum erscheinen genau in der Reihenfolge wie hier:
   // darum jede NEUE Liste ganz oben eintragen, dann steht sie auf der Seite oben.
@@ -74,7 +76,26 @@ window.QAIDY_DATEN = {
     // Muster:
     // { datum: "2026-11-01", name: "أحمد", betrag: 100, waehrung: "USD" },
     // { datum: "2026-11-03", name: "Layla", betrag: 50, waehrung: "EUR", notiz: "Für den Weg" },
-    // Die Listen unten haben kein Datum – darum steht bei diesen Spenden keins.
+    // Bei den älteren Listen ist der Monat nicht bekannt – darum steht dort keiner.
+
+    // ---- Liste Dezember 2026, Nr. 1–20 ----
+    // Nr. 13, 16, 17 und 18 stehen mit gleichem Betrag schon in der Dinar-Liste – offen, ob es neue Monatsbeiträge sind.
+    { datum: "2026-12", name: "شرف سعيد", betrag: 100, waehrung: "EUR" },   // Dez. Nr. 1
+    { datum: "2026-12", name: "جاسم زيدو", betrag: 100, waehrung: "EUR" },   // Dez. Nr. 2
+    { datum: "2026-12", name: "خلات عيدو", betrag: 100, waehrung: "EUR" },   // Dez. Nr. 3
+    { datum: "2026-12", name: "شوكت كورو", betrag: 100, waehrung: "EUR" },   // Dez. Nr. 4
+    { datum: "2026-12", name: "صالح نرمو", betrag: 100, waehrung: "EUR" },   // Dez. Nr. 5
+    { datum: "2026-12", name: "عيسى درويش", betrag: 50, waehrung: "EUR" },   // Dez. Nr. 6
+    { datum: "2026-12", name: "سمير درويش", betrag: 50, waehrung: "EUR" },   // Dez. Nr. 7
+    { datum: "2026-12", name: "سلو يونس", betrag: 50, waehrung: "EUR" },   // Dez. Nr. 8
+    { datum: "2026-12", name: "بديع جميل", betrag: 100, waehrung: "EUR" },   // Dez. Nr. 9
+    { datum: "2026-12", name: "طارق جميل", betrag: 100, waehrung: "EUR" },   // Dez. Nr. 10
+    { datum: "2026-12", name: "عادل جميل", betrag: 50, waehrung: "EUR" },   // Dez. Nr. 11
+    { datum: "2026-12", name: "عزت فرحان", betrag: 50, waehrung: "EUR" },   // Dez. Nr. 12
+    { datum: "2026-12", name: "رشو قاسم", betrag: 150000, waehrung: "IQD" },   // Dez. Nr. 14
+    { datum: "2026-12", name: "زهير حجي عيدو", betrag: 100000, waehrung: "IQD" },   // Dez. Nr. 15
+    { datum: "2026-12", name: "صديق خمو", betrag: 30000, waehrung: "IQD" },   // Dez. Nr. 19
+    { datum: "2026-12", name: "دلگش جانگير", betrag: 30000, waehrung: "IQD" },   // Dez. Nr. 20
 
     // ---- Neue Liste „خێرا خەلکێ گوندێ سینا“ (Spenden der Leute aus dem Dorf Sina), Nr. 1–20 ----
     // Zwei weitere Listen mit demselben Titel waren schon komplett erfasst und sind NICHT nochmal eingetragen.
